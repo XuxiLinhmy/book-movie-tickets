@@ -40,8 +40,6 @@ public class MovieRequest {
     @NotNull(message = "Duration cannot be null")
     private Integer duration;
 
-    @JsonFormat(pattern = "dd/MM/yyyy")
-    private LocalDateTime releaseDate;
 
     @NotNull(message = "Release start date cannot be null")
     @DateTimeFormat(pattern = "yyyy-MM-dd HH:mm:ss")

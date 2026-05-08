@@ -89,9 +89,11 @@ public class TicketPriceServiceImpl implements ITicketPriceService {
 
     private TicketPriceResponse toResponse(TicketPrice entity) {
         return TicketPriceResponse.builder()
+                .id(entity.getId())        //linh them
                 .typeSeat(entity.getTypeSeat().name())
                 .typeMovie(entity.getTypeMovie().toValue())
                 .price(entity.getPrice())
+                .dayType(entity.getDayType())    //linh them
                 .startTime(entity.getStartTime())
                 .endTime(entity.getEndTime())
                 .build();

@@ -1,5 +1,7 @@
 package com.ra.base_spring_boot.dto.req;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
@@ -24,8 +26,14 @@ public class TicketPriceRequest {
 
     @NotNull(message = " Day type cannot be null")
     private Boolean dayType; // false: T2-5, true: T6-7-CN-Lễ
+
+    @Schema(type = "string", example = "09:00:00")
+    @JsonFormat(pattern = "HH:mm:ss")
     @NotNull(message = " Start time cannot be null")
     private LocalTime startTime;
+
+    @Schema(type = "string", example = "09:00:00")
+    @JsonFormat(pattern = "HH:mm:ss")
     @NotNull(message = " End time cannot be null")
     private LocalTime endTime;
 

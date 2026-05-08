@@ -2,6 +2,9 @@ package com.ra.base_spring_boot.dto.statistic.req;
 
 import lombok.*;
 
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
 @Getter
 @Setter
 @NoArgsConstructor
@@ -9,8 +12,6 @@ import lombok.*;
 @Builder
 public class RevenueStatisticRequest {
 
-    private Long movieId;    // Lọc theo phim
-    private Long genreId;    // Lọc theo thể loại phim
-    private Long theaterId;  // Lọc theo rạp
-    private Long screenId;   // Lọc theo phòng chiếu
+    private LocalDate fromDate; // 2026-03-02
+    private LocalDate toDate;
 }

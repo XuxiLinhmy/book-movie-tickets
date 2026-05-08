@@ -79,7 +79,6 @@ public class MovieServiceImpl implements IMovieService {
                 .trailer(request.getTrailer())
                 .type(request.getType())
                 .duration(request.getDuration())
-                .releaseDate(request.getReleaseDate())
                 .releaseStartDate(request.getReleaseStartDate())
                 .releaseEndDate(request.getReleaseEndDate())
                 .status(request.getStatus())
@@ -103,7 +102,6 @@ public class MovieServiceImpl implements IMovieService {
         movie.setTrailer(request.getTrailer());
         movie.setType(request.getType());
         movie.setDuration(request.getDuration());
-        movie.setReleaseDate(request.getReleaseDate());
         movie.setReleaseStartDate(request.getReleaseStartDate());
         movie.setReleaseEndDate(request.getReleaseEndDate());
         movie.setStatus(request.getStatus());
@@ -137,7 +135,6 @@ public class MovieServiceImpl implements IMovieService {
                 .trailer(movie.getTrailer())
                 .type(movie.getType())
                 .duration(movie.getDuration())
-                .releaseDate(movie.getReleaseDate())
                 .releaseStartDate(movie.getReleaseStartDate())
                 .releaseEndDate(movie.getReleaseEndDate())
                 .status(movie.getStatus())

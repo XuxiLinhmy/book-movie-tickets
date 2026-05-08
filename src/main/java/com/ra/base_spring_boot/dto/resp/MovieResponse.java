@@ -23,7 +23,6 @@ public class MovieResponse {
     private String trailer;
     private MovieType type;
     private Integer duration;
-    private LocalDateTime releaseDate;
     private MovieStatus status;
     private LocalDateTime releaseStartDate;
     private LocalDateTime releaseEndDate;
